@@ -316,3 +316,6 @@ public class Homework11 {
 }
 ```
 ![Alt homework11](./images/homework11.jpg)
+
+### 2048
+- C2048GUI.java 파일을 실행하여 플레이할 수 있습니다.
